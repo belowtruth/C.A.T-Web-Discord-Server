@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAT | Country Arsenal Tournament</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+  :root {
+    color-scheme: light;
+    --red: #984943;
+    --red-deep: #7c3b37;
+    --yellow: #dbbd7a;
+    --cream: #f4ecda;
+    --ink: #34211e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --red: #7a3a36; --red-deep: #5e2d2a; --yellow: #c9ab6c; }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    background: var(--red);
+    color: var(--cream);
+    font: 400 18px/1.6 Archivo, system-ui, sans-serif;
+  }
+  .wrap { width: min(1080px, 100% - 40px); margin-inline: auto; }
+  a { color: inherit; }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+
+  nav { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding: 22px 0; }
+  .logo { font-weight: 800; font-stretch: 125%; font-size: 24px; color: var(--yellow); }
+  .links { display: flex; gap: 24px; align-items: center; font-size: 16px; }
+  .links a:not(.btn) { text-decoration: none; }
+  .links a:not(.btn):hover { text-decoration: underline; }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 8px;
+    background: var(--yellow);
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+    transition: filter .2s;
+  }
+  .btn:hover { filter: brightness(1.06); }
+  .small { padding: 8px 18px; }
+
+  .hero { background: linear-gradient(var(--red), var(--red-deep)); }
+  header { padding: clamp(64px, 12vh, 130px) 0; }
+  h1 { font-size: clamp(38px, 9vw, 112px); font-weight: 800; font-stretch: 80%; line-height: .98; }
+  header p { max-width: 46ch; margin: 28px 0 36px; font-size: 20px; }
+  h2 { font-size: clamp(30px, 4.5vw, 48px); font-weight: 750; line-height: 1.1; margin-bottom: 28px; }
+  h3 { font-size: 22px; line-height: 1.3; margin-bottom: 8px; }
+
+  section { padding: 80px 0; scroll-margin-top: 16px; }
+  /* each section fades in from the color of the one above */
+  section { background: linear-gradient(var(--from), var(--bg) 72px); }
+  .light { --bg: var(--yellow); --from: var(--red); color: var(--ink); }
+  .hero + .light { --from: var(--red-deep); }
+  .paper { --bg: var(--cream); --from: var(--yellow); color: var(--ink); }
+  .dark { --bg: var(--red); --from: var(--cream); }
+  .cta { background: linear-gradient(var(--cream), var(--red) 72px, var(--red-deep)); }
+  .light a:focus-visible, .paper a:focus-visible, .paper summary:focus-visible { outline-color: var(--ink); }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px 48px; }
+  .cols > * { border-top: 2px solid currentColor; padding-top: 18px; }
+
+  .countries { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; padding: 0; }
+  .countries li { padding: 10px 20px; border: 1px solid rgb(244 236 218 / .45); border-radius: 99px; }
+
+  details { border-bottom: 1px solid rgb(52 33 30 / .25); padding: 18px 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p { margin-top: 10px; max-width: 60ch; }
+
+  .cta { text-align: center; }
+  footer { background: var(--red-deep); padding: 32px 0; font-size: 15px; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <nav class="wrap">
+    <span class="logo">CAT</span>
+    <div class="links">
+      <a href="#how">How it works</a>
+      <a href="#rules">Rules</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn small" href="https://discord.gg/CXR6DqxrEt" target="_blank" rel="noopener">Join</a>
+    </div>
+  </nav>
+  <header class="wrap">
+    <h1>Country Arsenal<br>Tournament</h1>
+    <p>Pick your country, join the server and play for your flag.</p>
+    <a class="btn" href="https://discord.gg/CXR6DqxrEt" target="_blank" rel="noopener">Join the Discord</a>
+  </header>
+</div>
+
+<section class="light">
+  <div class="wrap cols">
+    <div><h3>Country Tournaments</h3><p>Nation against nation. Win it for your flag, or blame it on ping.</p></div>
+    <div><h3>Infinite Match Hosts</h3><p>One match ends, the next one is ready. There’s always room to play.</p></div>
+    <div><h3>Community</h3><p>Find teammates, talk in VC and follow every result in one place.</p></div>
+  </div>
+</section>
+
+<section id="how" class="paper">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="cols">
+      <div><h3>1. Join the server</h3><p>Hop into our Discord and read the rules.</p></div>
+      <div><h3>2. Pick your country</h3><p>Choose who you’re representing and meet your team.</p></div>
+      <div><h3>3. Play</h3><p>Jump into a hosted match or sign up for the next tournament.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <h2>Pick your side</h2>
+    <ul class="countries">
+      <li>Argentina</li><li>Brazil</li><li>Chile</li><li>Uruguay</li><li>Mexico</li>
+      <li>Spain</li><li>United States</li><li>Germany</li><li>Philippines</li><li>Your country?</li>
+    </ul>
+  </div>
+</section>
+
+<section id="rules" class="light">
+  <div class="wrap">
+    <h2>Rules</h2>
+    <div class="cols">
+      <div><h3>Play fair</h3><p>No cheats, exploits or alt accounts.</p></div>
+      <div><h3>Respect everyone</h3><p>Banter is fine, harassment isn’t.</p></div>
+      <div><h3>Listen to hosts</h3><p>Hosts and staff have the final call in matches.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="paper">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <details><summary>Do I need to be a pro?</summary><p>No. Anyone can join and play.</p></details>
+    <details><summary>Can I host matches?</summary><p>Ask the staff on Discord about becoming a host.</p></details>
+    <details><summary>What if a player looks suspicious?</summary><p>Staff can put them under Recording Rules: they must record their screen while they play and send the clip when asked.</p></details>
+    <details><summary>What if I don’t record or send the clip?</summary><p>Staff will decide on a penalty, which can include removal from the match or tournament.</p></details>
+    <details><summary>How do I report someone?</summary><p>Open a report on the Discord and attach a clip if you have one.</p></details>
+    <details><summary>Can I switch countries?</summary><p>Ask the staff before the tournament starts.</p></details>
+    <details><summary>My country isn’t listed</summary><p>Let us know on the server so it can be added.</p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Your country needs you</h2>
+    <a class="btn" href="https://discord.gg/CXR6DqxrEt" target="_blank" rel="noopener">Join the Discord</a>
+  </div>
+</section>
+
+<footer><div class="wrap">Country Arsenal Tournament</div></footer>
+
+</body>
+</html>
