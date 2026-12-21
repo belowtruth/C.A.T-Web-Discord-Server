@@ -60,10 +60,6 @@ Open a report on the Discord and attach a clip if you have one.
 Ask the staff on Discord about becoming a host.
 </details>
 
-## Website
-
-The site is a single `index.html` file. Open it in your browser, or publish it from **Settings → Pages → Deploy from a branch** (`main`, `/ (root)`).
-
 <div align="center">
 
 [![Join CAT](https://img.shields.io/badge/Your_country_needs_you-Join_CAT-984943?style=for-the-badge)](https://discord.gg/CXR6DqxrEt)
